@@ -1,0 +1,32 @@
+{
+  "name": "codepulse",
+  "version": "1.0.0",
+  "description": "Auto-maintains skill.md and agent.md after every git commit using AI",
+  "type": "module",
+  "bin": {
+    "codepulse": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "bun build ./src/cli.ts --outdir ./dist --target node --format esm",
+    "dev": "bun run ./src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "opencode",
+    "agent",
+    "git-hook",
+    "claude",
+    "gemini",
+    "openai",
+    "ai",
+    "devtools"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^25.5.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
