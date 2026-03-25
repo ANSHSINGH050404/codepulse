@@ -72,8 +72,8 @@ export function collectCommitContext(projectRoot: string): CommitContext {
     "| head -n 80"
   );
 
-  const skillFile = path.join(projectRoot, "skill.md");
-  const agentFile = path.join(projectRoot, "agent.md");
+  const skillFile = path.join(projectRoot, "SKILL.md");
+  const agentFile = path.join(projectRoot, "AGENT.md");
 
   return {
     hash,

@@ -29,12 +29,12 @@ export async function run(opts: RunOptions): Promise<void> {
   const provider = createProvider(opts.provider, opts.apiKey);
   const docs = await provider.generate(ctx);
 
-  const skillPath = path.join(projectRoot, "skill.md");
-  const agentPath = path.join(projectRoot, "agent.md");
+  const skillPath = path.join(projectRoot, "SKILL.md");
+  const agentPath = path.join(projectRoot, "AGENT.md");
 
   fs.writeFileSync(skillPath, docs.skill_md, "utf8");
   fs.writeFileSync(agentPath, docs.agent_md, "utf8");
 
-  log.success("skill.md updated");
-  log.success("agent.md updated");
+  log.success("SKILL.md updated");
+  log.success("AGENT.md updated");
 }

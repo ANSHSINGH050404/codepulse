@@ -1,6 +1,6 @@
 # codepulse
 
-Auto-maintains `skill.md` and `agent.md` in your project after every git commit — powered by your choice of **Claude**, **Gemini**, or **GPT-4o**.
+Auto-maintains `SKILL.md` and `AGENT.md` in your project after every git commit — powered by your choice of **Claude**, **Gemini**, or **GPT-4o**.
 
 ```
 ◆ Provider: anthropic
@@ -110,8 +110,13 @@ Always read skill.md and agent.md at the start of each session.
 
 ## Example output
 
-**`agent.md` (Definition Layer)**
+**`AGENT.md` (Definition Layer)**
 ```markdown
+---
+name: codepulse-agent
+description: Principal AI Architect for the CodePulse Git automation environment.
+---
+
 # 🎭 Project Persona: Principal AI Architect
 
 ## 👤 Role
@@ -128,8 +133,13 @@ Always read skill.md and agent.md at the start of each session.
 - Provide mermaid diagrams for any logic over 5 steps.
 ```
 
-**`skill.md` (Execution Layer)**
+**`SKILL.md` (Execution Layer)**
 ```markdown
+---
+name: codepulse-skills
+description: Core capabilities and SOPs for the CodePulse project.
+---
+
 # 🛠️ Project Capabilities & SOPs
 
 ## ⚙️ Skill: Git Context Collection
@@ -140,13 +150,6 @@ Collects commit hash, message, diff, and tree structure to provide project state
 2. Filter out `.lock` and `node_modules`.
 3. Truncate diffs over 14k characters.
 4. Output structured `CommitContext` JSON.
-
-## 🧠 Skill: AI Model Provisioning
-### Description
-Switches between Anthropic, Gemini, and OpenAI based on user config.
-### Parameters
-- `provider`: (anthropic | gemini | openai)
-- `apiKey`: string (required)
 
 ## 📊 Developer Growth
 - **Learned**: Deep understanding of Agentic AI Layers (Definition vs Execution).

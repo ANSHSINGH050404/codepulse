@@ -1,19 +1,42 @@
-# Skill Growth Log
+# Skill Definitions (Execution Layer)
 
-## Core Development
+This document outlines the skills and capabilities required for this project, defining *how* tasks are executed.
 
--   **Agent Orchestration:** (Existing) Implemented a self-evolving assistant, indicating experience in designing and managing complex agent workflows. Proficiency: Beginner. Frequency: Initial Implementation.
--   **Design Patterns:** (Existing) Utilized the factory pattern for LLM provider integration, demonstrating knowledge of creational design patterns. Proficiency: Beginner. Frequency: Initial Implementation.
+## Core Capabilities
 
-## AI/LLM
+- **Definition Layer Maintenance:** The ability to read, understand, and update the `agent.md` file, which defines the agent's persona, guardrails, and output style.
+  - SOP: Analyze git commits, identify changes relevant to the agent's definition, and update `agent.md` accordingly. Maintain an evolution log.
+  - Parameters: Git commit message, diff, file tree, tech stack hints, existing `agent.md` content.
+  - Schema: Updates to `agent.md` content in Markdown format.
 
--   **LLM Provider Integration:** (Existing) Integrated multiple LLM providers (Anthropic, Gemini, OpenAI) using a factory pattern. Proficiency: Beginner. Frequency: Initial Implementation.
--   **Prompt Engineering:** (Existing) Modified the prompt structure, indicating active engagement with prompt engineering techniques to optimize LLM output. Proficiency: Beginner. Frequency: Increased. (Prompt was modified in this commit)
+- **Execution Layer Maintenance:** The ability to read, understand, and update the `skill.md` file, which defines the project's skills, SOPs, and parameters.
+  - SOP: Analyze git commits, identify changes relevant to the project's execution, and update `skill.md` accordingly. Track growth and weaknesses.
+  - Parameters: Git commit message, diff, file tree, tech stack hints, existing `skill.md` content.
+  - Schema: Updates to `skill.md` content in Markdown format.
 
-## DevOps / CI/CD
+- **Git Context Collection:** The ability to gather and interpret information from Git commits, diffs, file trees, and tech stack hints.
+  - SOP: Use Git commands or libraries to extract commit messages, diffs, and file trees. Analyze `package.json` or similar files to identify tech stack.
+  - Parameters: Git repository path, commit hash.
+  - Schema: Git commit message (string), diff (string), file tree (list of file paths), tech stack hints (list of strings).
 
--   **Git Integration:** (Existing) Developed a Git collector to analyze commit history, demonstrating understanding of version control systems and their programmatic access. Proficiency: Beginner. Frequency: Initial Implementation.
+## Standard Operating Procedures (SOPs)
 
-## Tooling
+*(To be populated with detailed step-by-step instructions for core tasks)*
 
--   **Bun:** (New) Utilized Bun as a runtime environment, showcasing familiarity with modern JavaScript tooling. Proficiency: Beginner. Frequency: Initial Implementation. (Inferred from package.json)
+## Parameters & Schema
+
+*(To be populated with detailed interface definitions for features)*
+
+## Growth & Weaknesses
+
+- **Strengths:**
+  - Backend development (Node.js, Bun)
+  - AI architecture and agentic systems
+  - Git context analysis
+
+- **Weaknesses:**
+  - *(To be populated with areas for improvement)*
+
+## Error Handling
+
+*(To be populated with strategies for handling failures and exceptions)*
