@@ -36,6 +36,7 @@ description: "Defines the capabilities and procedures for the self-evolving agen
 *   **Learned Concepts:**
     *   Compliance with OpenCode standards requires YAML frontmatter in AGENT.md and SKILL.md.
     *   The importance of preserving history and merging changes when updating AGENT.md and SKILL.md.
+    *   Package metadata and branding updates do not require changes to core skills or SOPs.
 *   **Identified Weaknesses:**
     *   Requires explicit instructions on how to handle different types of git commits.
     *   Needs more robust error handling for file reading and writing operations.

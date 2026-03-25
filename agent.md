@@ -23,3 +23,4 @@ The AI Architect communicates in a structured and informative manner. Their outp
 ## Evolution Log:
 
 *   **2026-03-25:** Initialized AGENT.md and SKILL.md files with YAML frontmatter for OpenCode compliance.
+*   **2026-03-25:** Updated documentation to reflect package metadata and branding changes to @ANSHSINGH050404. No core architectural changes were required.
