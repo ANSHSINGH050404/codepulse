@@ -21,12 +21,26 @@
     "ai",
     "devtools"
   ],
-  "license": "MIT",
+"license": "MIT",
+  "author": "Ansh Singh <https://github.com/ANSHSINGH050404>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ANSHSINGH050404/codepulse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ANSHSINGH050404/codepulse/issues"
+  },
+  "homepage": "https://github.com/ANSHSINGH050404/codepulse#readme",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "devDependencies": {
     "@types/bun": "latest",
-    "@types/node": "^25.5.0"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
+    "@types/node": "^21.0.0",
+    "typescript": "^5.3.3"
   }
 }

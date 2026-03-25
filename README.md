@@ -161,7 +161,7 @@ Collects commit hash, message, diff, and tree structure to provide project state
 ## Development
 
 ```bash
-git clone https://github.com/yourname/codepulse
+git clone https://github.com/ANSHSINGH050404/codepulse
 cd codepulse
 bun install
 bun run dev install --provider anthropic   # local dev
