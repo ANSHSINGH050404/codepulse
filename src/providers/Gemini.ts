@@ -1,4 +1,4 @@
-import type { AIProvider, CommitContext, GeneratedDocs, ProviderConfig } from "../types.ts";
+import type { AIProvider, CommitContext, GeneratedDocs, ProviderConfig } from "../types.js";
 import { SYSTEM_PROMPT, buildUserPrompt, parseResponse } from "../core/prompt.js";
 
 const DEFAULT_MODEL = "gemini-2.0-flash";

@@ -112,39 +112,40 @@ Always read skill.md and agent.md at the start of each session.
 
 **`skill.md`**
 ```markdown
-# Project Skills
+# Developer Growth Log
 
-## Language & Runtime
-- Go 1.22, modules-based layout
+## 🛠️ Skills Catalog
+### Backend
+- **Node.js/Bun**: Proficiency with high-performance TS runtimes.
+- **REST APIs**: Designing scalable endpoints using modular routing.
 
-## Patterns
-- Repository pattern for DB access (internal/repo/)
-- Middleware chaining via net/http Handler wrapping
-- Errors wrapped with fmt.Errorf("%w", err)
+### Frontend
+- **Vanilla CSS**: Building custom UIs without frameworks (Modern design).
 
-## Conventions
-- All handlers return (http.HandlerFunc, error)
-- Config via os.Getenv — never hardcoded
+## 🧠 Concepts Learned
+- **Git Hooks**: Integrated `post-commit` automation into the dev lifecycle.
+- **ESM Modules**: Handling `.js` vs `.ts` resolution in Node/Bun.
+
+## ⚠️ Weak Areas
+- **TypeScript Config**: Struggled with `moduleResolution` settings in `tsconfig.json`.
+- **Async Error Handling**: Noticed some missing `try/catch` in provider implementation.
 ```
 
 **`agent.md`**
 ```markdown
-# Project: myapi
+# Agent Evolution & Insights
 
-## What This Is
-REST API for task management — Go + PostgreSQL.
+## 🔄 Agent Log
+- **v1.1**: Now tracking specific dev weaknesses and patterns.
+- **v1.0**: Initial integration with Git and multiple AI providers.
 
-## Current Goals
-- Complete JWT auth layer
-- Add CRUD endpoints for /tasks
+## 🕵️ Work Insights
+- **Patterns**: You tend to build the core logic first and move quickly, occasionally omitting error handling in utility functions.
+- **Focus**: High emphasis on clean, readable code and rich aesthetics.
 
-## Recent Progress
-- [a3f1c2e] Added JWT middleware wiring in main.go
-- [b72dd1a] Implemented user repository with pgx
-
-## Likely Next Steps
-- Wire JWT to protected routes
-- Integration tests for /tasks
+## 💡 Practice Improvements
+- **Decision Making**: Consider adding unit tests for the AI provider parsers to ensure reliability as they evolve.
+- **Refactoring**: The provider factory could use a more dynamic discovery pattern to support new models easily.
 ```
 
 ---

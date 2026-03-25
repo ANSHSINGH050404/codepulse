@@ -1,7 +1,7 @@
 import { execSync } from "child_process";
 import fs from "fs";
 import path from "path";
-import type { CommitContext } from "../types.ts";
+import type { CommitContext } from "../types.js";
 
 const MAX_DIFF_CHARS = 14_000;
 
@@ -65,14 +65,11 @@ export function collectCommitContext(projectRoot: string): CommitContext {
     diff = diff.slice(0, MAX_DIFF_CHARS) + "\n\n[... diff truncated ...]";
   }
 
+  // List tracked files, up to a reasonable limit, excluding some extensions
   const tree = run(
-    "find . -maxdepth 3 " +
-    "-not -path '*/node_modules/*' " +
-    "-not -path '*/.git/*' " +
-    "-not -path '*/.next/*' " +
-    "-not -path '*/dist/*' " +
-    "-not -path '*/target/*' " +
-    "| sort"
+    "git ls-files " +
+    "':(exclude)*.ico' ':(exclude)*.png' ':(exclude)*.jpg' ':(exclude)*.svg' ':(exclude)*.woff*' " +
+    "| head -n 80"
   );
 
   const skillFile = path.join(projectRoot, "skill.md");

@@ -1,5 +1,5 @@
-import type { AIProvider, Provider, ProviderConfig } from "../types.ts";
-import { AnthropicProvider } from "./Antropic.js";
+import type { AIProvider, Provider, ProviderConfig } from "../types.js";
+import { AnthropicProvider } from "./Anthropic.js";
 import { GeminiProvider } from "./Gemini.js";
 import { OpenAIProvider } from "./Openai.js";
 
