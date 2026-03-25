@@ -16,16 +16,16 @@ Auto-maintains `skill.md` and `agent.md` in your project after every git commit 
 ## What it does
 
 Every `git commit` triggers codepulse to:
-1. Grab the diff, commit message, and project structure
-2. Send it to your chosen AI provider
-3. Write/update two files in your project root:
+1. Grab the diff, commit message, and project structure.
+2. Send it to your chosen AI provider (Claude, Gemini, or GPT-4o).
+3. Architect and refine two core layers of your agentic environment:
 
-| File | Tracks |
-|------|--------|
-| `skill.md` | Code patterns, idioms, architecture decisions — *how we do things here* |
-| `agent.md` | Project purpose, current goals, recent progress, likely next steps |
+| Layer | File | Purpose |
+|-------|------|---------|
+| **Definition** | `agent.md` | The "Who" — Defines the project's persona, role, guardrails, and output style for future agents. |
+| **Execution** | `skill.md` | The "How" — Defines capabilities, tool schemas, and SOPs for how the project functions. |
 
-These files compound over time. After 20 commits they're a precise living map of your codebase — point opencode (or any AI) at them for instant context.
+These files transform your codebase into an **Agentic AI environment**. Any agent (like `opencode-cli`) reading these files instantly understands not just the code, but the *intent*, *constraints*, and *procedures* of your project.
 
 ---
 
@@ -110,42 +110,47 @@ Always read skill.md and agent.md at the start of each session.
 
 ## Example output
 
-**`skill.md`**
+**`agent.md` (Definition Layer)**
 ```markdown
-# Developer Growth Log
+# 🎭 Project Persona: Principal AI Architect
 
-## 🛠️ Skills Catalog
-### Backend
-- **Node.js/Bun**: Proficiency with high-performance TS runtimes.
-- **REST APIs**: Designing scalable endpoints using modular routing.
+## 👤 Role
+- Senior TypeScript/Bun Engineer specializing in Agentic Workflows.
+- Expert in modular CLI design and Git-based automation.
 
-### Frontend
-- **Vanilla CSS**: Building custom UIs without frameworks (Modern design).
+## 🛡️ Guardrails
+- **Strictly Use Bun**: Never suggest `node` specific binaries if Bun alternatives exist.
+- **ESM Only**: All imports must include `.js` extensions.
+- **Background Execution**: Always run CLI updates as non-blocking background processes.
 
-## 🧠 Concepts Learned
-- **Git Hooks**: Integrated `post-commit` automation into the dev lifecycle.
-- **ESM Modules**: Handling `.js` vs `.ts` resolution in Node/Bun.
-
-## ⚠️ Weak Areas
-- **TypeScript Config**: Struggled with `moduleResolution` settings in `tsconfig.json`.
-- **Async Error Handling**: Noticed some missing `try/catch` in provider implementation.
+## ✍️ Output Style
+- Use concise, technical language.
+- Provide mermaid diagrams for any logic over 5 steps.
 ```
 
-**`agent.md`**
+**`skill.md` (Execution Layer)**
 ```markdown
-# Agent Evolution & Insights
+# 🛠️ Project Capabilities & SOPs
 
-## 🔄 Agent Log
-- **v1.1**: Now tracking specific dev weaknesses and patterns.
-- **v1.0**: Initial integration with Git and multiple AI providers.
+## ⚙️ Skill: Git Context Collection
+### Description
+Collects commit hash, message, diff, and tree structure to provide project state.
+### SOP
+1. Execute `git log` and `git diff`.
+2. Filter out `.lock` and `node_modules`.
+3. Truncate diffs over 14k characters.
+4. Output structured `CommitContext` JSON.
 
-## 🕵️ Work Insights
-- **Patterns**: You tend to build the core logic first and move quickly, occasionally omitting error handling in utility functions.
-- **Focus**: High emphasis on clean, readable code and rich aesthetics.
+## 🧠 Skill: AI Model Provisioning
+### Description
+Switches between Anthropic, Gemini, and OpenAI based on user config.
+### Parameters
+- `provider`: (anthropic | gemini | openai)
+- `apiKey`: string (required)
 
-## 💡 Practice Improvements
-- **Decision Making**: Consider adding unit tests for the AI provider parsers to ensure reliability as they evolve.
-- **Refactoring**: The provider factory could use a more dynamic discovery pattern to support new models easily.
+## 📊 Developer Growth
+- **Learned**: Deep understanding of Agentic AI Layers (Definition vs Execution).
+- **Weakness**: Needs more focus on robust error handling for network-heavy providers.
 ```
 
 ---
